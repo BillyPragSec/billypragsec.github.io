@@ -90,6 +90,9 @@ Following the [IEEE Reviewer Policy](https://journals.ieeeauthorcenter.ieee.org/
 * Nick Nikiforakis, Stony Brook University
 * Emmanouil Vasilomanolakis, Technical University of Denmark
 
+### Publicity Chair
+* Natalia Stakhanova, University of Saskatchewan, Canada
+
 ### Web Chairs
 * Anastasia Safargalieva, Technical University of Denmark
 * Dario Maddaloni, Technical University of Denmark
